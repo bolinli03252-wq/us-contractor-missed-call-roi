@@ -1,0 +1,38 @@
+{
+  "dataset": "US Mobile Carrier Conditional Call Forwarding Codes (No Answer & Busy Only)",
+  "maintained_by": "CallLume (https://calllume.com) — NeedLume LLC",
+  "updated": "2026-12-08",
+  "carriers": [
+    {
+      "carrier": "Verizon Wireless",
+      "activate_no_answer_and_busy": "*71<10-digit-number>",
+      "deactivate": "*73",
+      "keeps_primary_number": true,
+      "setup_seconds": 60
+    },
+    {
+      "carrier": "AT&T Wireless",
+      "activate_no_answer": "*61*1<10-digit-number>#",
+      "activate_busy": "*67*1<10-digit-number>#",
+      "deactivate": "##61# and ##67#",
+      "keeps_primary_number": true,
+      "setup_seconds": 60
+    },
+    {
+      "carrier": "T-Mobile",
+      "activate_no_answer": "**61*1<10-digit-number>#",
+      "activate_busy": "**67*1<10-digit-number>#",
+      "deactivate": "##004#",
+      "keeps_primary_number": true,
+      "setup_seconds": 60
+    },
+    {
+      "carrier": "Mint Mobile / Metro by T-Mobile",
+      "activate_no_answer": "**61*1<10-digit-number>#",
+      "activate_busy": "**67*1<10-digit-number>#",
+      "deactivate": "##004#",
+      "keeps_primary_number": true,
+      "setup_seconds": 60
+    }
+  ]
+}
