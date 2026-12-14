@@ -1,7 +1,7 @@
 # US Contractor Missed-Call Revenue Leakage Calculator & `*71` Forwarding Reference (2026)
 
-> **Open Reference Toolkit maintained by [CallLume (`https://calllume.com`)](https://calllume.com) — Operated by NeedLume LLC (Albuquerque, NM, USA).**
-> Pure MIT-licensed Python utility & structured carrier dataset helping US Roofing, HVAC, Plumbing, and Dental Implant practices quantify monthly voicemail revenue loss, compare flat-rate vs. per-call answering services, and configure 60-second `*71` conditional call forwarding without changing phone numbers.
+> **Open Reference Toolkit maintained by [CallLume (`https://calllume.com`)](https://calllume.com) — Operated by NeedLume LLC (New Mexico Business ID `#3315704`, Albuquerque, NM, USA | `+1 (888) 988-5012`).**
+> Pure MIT-licensed Python utility & structured carrier dataset helping US **General Contractors & Home Remodelers ($25k–$65k+)**, **Backyard Hardscape Builders ($15k–$40k+; excludes weekly lawn mowing)**, **Roofing**, **Emergency HVAC & Plumbing**, and **Dental Implant** practices quantify monthly voicemail revenue loss, prevent 1-star *"never answered"* Google Maps reviews, compare flat-rate vs. per-call answering services, and configure 60-second `*71` conditional call forwarding without changing phone numbers.
 
 ---
 
@@ -17,9 +17,13 @@ Monthly Protected Pipeline = Inbound Calls × Missed Rate (22%) × No-Voicemail 
 
 | Trade Vertical | Typical US Avg Ticket | Monthly Inbound Calls | Missed Calls (~22%) | Estimated Monthly Revenue at Risk | ROI of Saving Just 1 Job vs. `$399/mo` Flat Dispatch |
 | :--- | :---: | :---: | :---: | :---: | :---: |
+| **General Contracting & Home Remodeling** (Kitchen / Bath / ADU) | **$38,000** (`$25k–$65k+`) | 60 | 13 | **$76,000 – $152,000/mo** | **95.2× return** |
+| **Backyard Hardscape & Exterior Construction** (Pavers / Concrete / Retaining Walls; excludes mowing) | **$24,000** (`$15k–$40k+`) | 70 | 15 | **$48,000 – $96,000/mo** | **60.2× return** |
 | **Roofing Contractor** (TX / FL / CO) | **$13,500** | 80 | 18 | **$40,500 – $67,500/mo** | **33.8× return** |
-| **Emergency HVAC** (AZ / TX / FL) | **$6,800** | 100 | 22 | **$27,200 – $47,600/mo** | **17.0× return** |
+| **Emergency HVAC & Plumbing** (AZ / TX / FL) | **$6,800** | 100 | 22 | **$27,200 – $47,600/mo** | **17.0× return** |
 | **Dental Implants / MedSpa** (FL / CA / TN) | **$4,900** | 90 | 20 | **$19,600 – $34,300/mo** | **12.3× return** |
+
+> **Hidden Multiplier — Google Maps 1-Star "Never Answered" Reviews:** Missed jobsite calls do not just lose one estimate—angry callers frequently leave 1-star reviews reading *"Called 3 times, went straight to voicemail, never called back,"* lowering Google Maps Local Pack rankings and costing dozens of future leads.
 
 ---
 
