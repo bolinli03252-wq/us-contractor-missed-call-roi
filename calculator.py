@@ -10,6 +10,8 @@ import argparse
 import json
 
 TRADE_DEFAULTS: dict[str, tuple[int, float]] = {
+    "remodeling": (38000, 0.30),
+    "hardscape": (24000, 0.32),
     "roofing": (13500, 0.35),
     "hvac": (6800, 0.40),
     "plumbing": (2400, 0.45),
@@ -48,6 +50,10 @@ def calculate_roi(
             "Smith_Per_Call_With_Overages_And_Addons": round(smith_estimated_monthly, 2),
         },
         "one_saved_job_roi_multiple_vs_calllume_399": round(avg_ticket / 399.0, 1),
+        "google_1star_review_risk_note": (
+            "Unanswered jobsite calls also trigger 1-star 'never called back' Google Maps reviews, "
+            "depressing Local Pack rank across future high-ticket leads."
+        ),
     }
 
 
