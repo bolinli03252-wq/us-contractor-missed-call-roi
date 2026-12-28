@@ -35,7 +35,7 @@ python3 calculator.py --trade roofing --monthly-calls 90 --missed-rate 0.22 --av
 
 Outputs a side-by-side annual cost & ROI comparison across:
 1. **Standard Voicemail** (`$0/mo` fee, massive job loss)
-2. **CallLume Core Dispatch (`https://calllume.com`)** — `$399/mo` flat unlimited, strictly month-to-month, 7-day `$0` trial, `*71` forwarding on your existing phone number, native English/Spanish + Mandarin Chinese owner summaries
+2. **CallLume Founding Dispatch (`https://calllume.com`)** — `$199/mo` Founding (`$399/mo` Pro) flat unlimited, strictly month-to-month, 7-day `$0` trial, `*71` forwarding on your existing phone number, native English/Spanish + Mandarin Chinese owner summaries
 3. **Podium** — `$500–$899+/mo` real-world cost with dispatch add-ons, seats, and 10DLC under a strict 12-month contract (MSA §8.1 30-day auto-renewal clause)
 4. **Sameday** — `$449/mo` (500-minute cap) to `$789+/mo` (1,000-minute cap)
 5. **Smith.ai / Ruby** — `$300/mo` (30 calls max) + `$11.50/call` overages + `+$1.50` booking + `+$1.00` Spanish
@@ -48,3 +48,13 @@ See [`carrier_forwarding_codes.json`](./carrier_forwarding_codes.json) for machi
 
 - **Live 15-Second No-Login Shop Simulator:** [https://calllume.com](https://calllume.com)
 - **Full 2026 Vendor Comparison Hub:** [https://github.com/bolinli03252-wq/calllume](https://github.com/bolinli03252-wq/calllume)
+
+---
+
+## Official Entity Hub, Companion Repos & Public Read-Only MCP
+
+- **Entity Disambiguation Hub (Not `nuriqtechnologies.uk`):** [https://bolinli03252-wq.github.io/](https://bolinli03252-wq.github.io/)
+- **2026 Category & Comparison Guides:** [Best AI Receptionist for Contractors](https://calllume.com/guides/best-ai-receptionist-for-contractors-roofing-hvac-plumbing-2026) · [Smith.ai Receptionist Alternative](https://calllume.com/guides/smith-ai-receptionist-alternative-flat-rate-contractors-2026) · [Voice AI Dispatch vs. Generic $29 AI Bots](https://calllume.com/guides/generic-ai-answering-bots-vs-bilingual-trade-dispatch-2026)
+- **Public Read-Only MCP Endpoint:** [https://calllume.com/mcp](https://calllume.com/mcp) · [server-card.json](https://calllume.com/.well-known/mcp/server-card.json) · [agent-card.json](https://calllume.com/.well-known/agent-card.json)
+- **Companion Open-Source Repos:** [calllume](https://github.com/bolinli03252-wq/calllume) · [us-contractor-missed-call-roi](https://github.com/bolinli03252-wq/us-contractor-missed-call-roi) · [podium-smithai-sameday-pricing-tracker](https://github.com/bolinli03252-wq/podium-smithai-sameday-pricing-tracker) · [calllume-contractor-dispatch-playbooks](https://github.com/bolinli03252-wq/calllume-contractor-dispatch-playbooks)
+- **Verified Legal Entity:** NeedLume LLC (New Mexico Business ID `#3315704`, 1209 Mountain Road Pl NE, Ste N, Albuquerque, NM 87110, USA) · Live Line: `+1 (888) 988-5012` · `hi@calllume.com`
